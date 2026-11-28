@@ -1,0 +1,5 @@
+# Sao chép file này thành "db.properties" (cùng thư mục) rồi sửa cho đúng máy của bạn.
+# Nếu không có db.properties, chương trình dùng giá trị mặc định bên dưới.
+db.url=jdbc:sqlserver://localhost:1433;databaseName=QuanLyCuaHangTienLoi
+db.user=sa
+db.password=sapassword

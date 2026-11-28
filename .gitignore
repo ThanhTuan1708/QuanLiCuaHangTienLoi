@@ -1,0 +1,19 @@
+# Output biên dịch
+bin/
+out/
+*.class
+
+# Bản sao lưu tạm
+_backup_src_*/
+
+# Cấu hình kết nối riêng của từng máy (xem db.properties.example)
+db.properties
+
+# File hóa đơn do chương trình xuất ra
+/hoadon/
+/src/hoadon/
+hoadonHD*.txt
+
+# IDE
+.metadata/
+.idea/workspace.xml
